@@ -1,20 +1,20 @@
 {
-  "name": "navec",
-  "package": "navec",
-  "version": "1.0.0",
-  "title": "مكتبة navec — مكتبة navec للغة APL للغة APL",
-  "description": "مكتبة navec للغة APL. كلمات عربية للغة APL تلف حزمة navec.",
-  "entry": "navec_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "navec"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "navec"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-navec"
+ "name": "navec",
+ "package": "navec",
+ "version": "1.0.0",
+ "title": "مكتبة navec للغة APL",
+ "description": "مكتبة navec للغة APL. كلمات عربية للغة APL تلف حزمة navec.",
+ "entry": "navec_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "navec"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "navec"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-navec"
 }
